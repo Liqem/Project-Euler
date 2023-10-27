@@ -10,4 +10,3 @@ for x in range(0,len(numberAsList)-12):
 
 print(max)
 
-#cock and balls

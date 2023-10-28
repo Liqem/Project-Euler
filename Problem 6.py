@@ -12,5 +12,4 @@ def squareSum():
     total = total**2
     return total
 
-
 print(squareSum()-sumSquare())

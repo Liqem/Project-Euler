@@ -1,0 +1,15 @@
+[project]
+name = "project-euler"
+version = "0.1.0"
+description = "Python solutions to Project Euler problems"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
